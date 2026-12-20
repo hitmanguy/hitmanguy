@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark_mode.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light_mode.svg">
-    <img alt="Sahil Chauhan — IIIT Bangalore terminal profile card" src="./assets/light_mode.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/dark_mode.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/light_mode.svg?v=2">
+    <img alt="Sahil Chauhan — IIIT Bangalore terminal profile card" src="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/light_mode.svg?v=2" width="100%">
   </picture>
 </p>
 
