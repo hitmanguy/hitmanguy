@@ -34,10 +34,9 @@ At **IIIT Bangalore**, building across both **ECE** (computer architecture, sign
 
 | Project | Stack | Focus |
 | :--- | :--- | :--- |
-| **[RISC-V Pipelined Processor Simulator](https://github.com/hitmanguy/RISCV-implementation-in-C-with-F-and-Q-extensions)** | C++ | 5-stage pipeline simulator with forwarding, load-use stalls, hazard handling, and cycle-by-cycle traces |
-| **[POEM Sparsity Estimation](https://github.com/hitmanguy/POEM-sparsity-estimation)** | MATLAB | Multi-round composite MLE for joint sparsity & variance estimation from sparse binary compressive measurements |
-| **[SIH 26037 — Autonomous Vehicles](https://github.com/hitmanguy/SIH_26037-Autonomous-Vehicles-on-Unstructured-Indian-Roads)** | MATLAB, Simulink | Adaptive path planning and collision avoidance stack for unstructured Indian roads (SIH 2026) |
-| **[ROS 2 SLAM (`slam_bot`)](https://github.com/hitmanguy/ros2_SLAM)** | Python, ROS 2 | Mobile robot simultaneous localization and mapping workspace |
+| **[RISC-V Pipelined Processor Simulator](https://github.com/hitmanguy/RISCV-implementation-in-C-with-F-and-Q-extensions)** | C++17 | 5-stage RV32IMF pipeline simulator with forwarding priority, 3-stage branch flush, 46 unit tests, and CMake CI |
+| **[Autonomous Vehicle Navigation Stack](https://github.com/hitmanguy/autonomous-vehicle-unstructured-roads)** | MATLAB, Simulink | Closed-loop perception (YOLOv8s + SAHI + DeepLab v3+), IMM fusion, multi-modal prediction, and 15-scenario verification |
+| **[ROS 2 SLAM (`slam_bot`)](https://github.com/hitmanguy/ros2_SLAM)** | Python, ROS 2 | Differential-drive robot simulation in Ignition Gazebo with EKF sensor fusion, SLAM Toolbox, Nav2, and Humble CI |
 
 #### AI, ML Systems & Software
 
