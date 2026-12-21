@@ -43,7 +43,7 @@ At **IIIT Bangalore**, building across both **ECE** (computer architecture, sign
 | Project | Stack | Focus |
 | :--- | :--- | :--- |
 | **[Quantized Classifier in a P4 Switch](https://github.com/hitmanguy/ACN-quantized-classifier-p4switch)** | Python, P4, BMv2 | Decision-tree packet classifier compiled to match-action tables; 16/8/6/4-bit accuracy vs. memory trade-off |
-| **[Iron Man Character Voice Chatbot](https://github.com/hitmanguy/character_voice_chatbot)** | Python, TypeScript | End-to-end voice pipeline combining Whisper STT, LLM reply, NLLB translation, and Coqui XTTSv2 / gTTS |
+| **[Multilingual Voice Chatbot (`Stark Voice Console`)](https://github.com/hitmanguy/multilingual-voice-chatbot)** | Python, TypeScript | Speech-to-speech chatbot with Whisper STT, NLLB-200 (18 languages), Hugging Face fine-tuned TinyLlama, XTTSv2/gTTS, and React UI |
 | **[Infiniox (`Arcade-discord`)](https://github.com/hitmanguy/Arcade-discord)** | TypeScript | Multiplayer prison-escape puzzle & strategy Discord bot with co-op, sabotage, and competitive modes |
 | **[Summer Analytics 2025](https://github.com/hitmanguy/summer_analytics_2025)** | Jupyter, Python | Data analytics assignments and capstone notebook work |
 
