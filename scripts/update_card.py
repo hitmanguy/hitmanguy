@@ -25,51 +25,69 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "profile_config.json"
 ASSETS_DIR = ROOT / "assets"
 
-# #6 Lucario (#448) Aura ASCII (35 cols x 22 rows)
+# High-detail classic monochrome terminal ASCII of Lucario (#448), 46 cols x 28 rows
 LUCARIO_ASCII: list[str] = [
-    '                 ++                ',
-    '           +*   +**                ',
-    '           +*++ ++*+               ',
-    '            ++++++*+            ✧  ',
-    '  ✧         +***#**+++             ',
-    '            +**++*++++++           ',
-    '          +***+++#*+++++++         ',
-    '          ++++++++++++++++         ',
-    '     +**   ++++++*+  +++++         ',
-    '   ++*+++   ++*#%%#++    ++*+      ',
-    '   +*+++   ++++*%#++++  ++*++      ',
-    '    ++++**+++ +%%*+ +**+++++##     ',
-    '       ++++  +#%#+   ++++++  *+    ',
-    '           +++**+++++       *+     ',
-    '        +**#*++++**#*++  +****+    ',
-    '       +*#***+++*#****++++++ +++   ',
-    '  ✧     ++*+++  ++**+++++      +   ',
-    '          +++     +++++         ✧  ',
-    '          ++++       +++           ',
-    '       ++**+          +++++        ',
-    '    ++++*++            +****+      ',
-    '                        +++++      ',
+    '                      (J(                     ',
+    '             )v       cdQ<                    ',
+    '             _hOu    xQqdf                    ',
+    '             +vxut~  /(twU+                   ',
+    '              irjjururQnJX?                   ',
+    '               1QL0OdpdbZzc[[                 ',
+    '              -QZwZp00znvccc)1|/              ',
+    '             jummOLfv]@$cccY/?t|t/-           ',
+    '           1nOmCCXcvYzhLXYU(]?)nvcv?          ',
+    '            |ttrxrnxnuvrnj(]f/]xzzXz_         ',
+    '            -)tt()|rxjYX<i  ]11]{ff(~         ',
+    ' itzcU0n|      1fJpd@w$$hX]          }XQt     ',
+    '+nLOzj[//     jQuC*$h$$0Qqvx+      /JCCvX)    ',
+    ' nCr|jv|     tcffjJZh$$cCU|cU(    [X0Cxr/-    ',
+    '  ttcXXXJX  ULrj  ~$$$qUt} ]UZYcvrzxJCvwBd    ',
+    '    [[//Qpw0z{   [p##M/      /pZJzvf/|}JO*mr  ',
+    '        +[     {tp$M8COt]_    ?j{??           ',
+    '           QzYnnvnQnmnrvcLYY|          Qmmz   ',
+    '         Lwbddd0vt(/jYYQpdbbZY+     YYpwmQ0z/ ',
+    '       tubdqqqwJzcXUUQbdqqqwUQv<cuYYJJr?]ttzUf',
+    '       tY00qq0UYc(?|nv0qdwwYXXUf/uuu__     ?/{',
+    '         )xnnxxtv     )xzYYXXvxu>             ',
+    '           <?111         11)ncj{              ',
+    '            ]/f)_           [tzzct            ',
+    '       {rrXzut}{              /jzcux          ',
+    '   ftYY0CppZ1                  ~n0mm0QYc      ',
+    '  +n)n|zcx|}                    }QmQCwOCU+    ',
+    '                                 ?ff[ff([     ',
+]
+LUCARIO_TONES: list[str] = [
+    '                      010                     ',
+    '             01       1110                    ',
+    '             0211    11120                    ',
+    '             011100  000110                   ',
+    '              0000111111110                   ',
+    '               01111112211100                 ',
+    '              011111111111110000              ',
+    '             0111110103211110000000           ',
+    '           0111111111121111000011110          ',
+    '            0001111111111000000111110         ',
+    '            00000001101100  000000000         ',
+    ' 00111110      001122122210          0110     ',
+    '011110000     011122222111110      0111110    ',
+    ' 1100010     01000112221110110    01111100    ',
+    '  00111111  1110  02221100 011111011111121    ',
+    '    0000111110   012220      011111000011211  ',
+    '        00     00122211000    00000           ',
+    '           111111111111111110          1111   ',
+    '         1122211100001111222110     111111110 ',
+    '       012111111111111211111111011111110000110',
+    '       0111111111000111121111110011100     000',
+    '         01111101     01111111110             ',
+    '           00000         0001100              ',
+    '            00000           001110            ',
+    '       010111000              001111          ',
+    '   0011111110                  011111111      ',
+    '  0101011100                    0111111110    ',
+    '                                 00000000     ',
 ]
 
-ASCII_COLOR_DARK: dict[str, str] = {
-    "+": "#3b82f6",
-    "*": "#38bdf8",
-    "#": "#7dd3fc",
-    "%": "#bae6fd",
-    "@": "#f0f9ff",
-    "✧": "#c084fc",
-}
-
-ASCII_COLOR_LIGHT: dict[str, str] = {
-    "+": "#1e40af",
-    "*": "#0369a1",
-    "#": "#0284c7",
-    "%": "#0ea5e9",
-    "@": "#0c4a6e",
-    "✧": "#7c3aed",
-}
-
-CAPTION = "[ #448 LUCARIO ]"
+CAPTION = "#448 lucario"
 
 # Line width in monospace characters for the right-hand spec panel
 SPEC_WIDTH = 62
@@ -383,11 +401,13 @@ def make_loc_row(stats: dict[str, Any], theme: dict[str, str], width: int = SPEC
     )
 
 
-def render_lucario_ascii(theme_name: str, x: float = 28.0, top_y: float = 82.0, row_h: float = 16.8) -> list[str]:
-    cmap = ASCII_COLOR_DARK if theme_name == "dark" else ASCII_COLOR_LIGHT
-    default_col = "#38bdf8" if theme_name == "dark" else "#0369a1"
+def render_lucario_ascii(theme_name: str, x: float = 24.0, top_y: float = 64.0, row_h: float = 13.6) -> list[str]:
+    if theme_name == "dark":
+        palette = {"0": "#6e7681", "1": "#adbac7", "2": "#e6edf3", "3": "#f85149"}
+    else:
+        palette = {"0": "#8c959f", "1": "#424a53", "2": "#1f2328", "3": "#cf222e"}
     elems: list[str] = []
-    for y_idx, row in enumerate(LUCARIO_ASCII):
+    for y_idx, (row, trow) in enumerate(zip(LUCARIO_ASCII, LUCARIO_TONES)):
         y = top_y + y_idx * row_h
         if not row.strip():
             continue
@@ -395,18 +415,18 @@ def render_lucario_ascii(theme_name: str, x: float = 28.0, top_y: float = 82.0, 
         i = 0
         n = len(row)
         while i < n:
-            ch = row[i]
-            if ch == " ":
+            tc = trow[i]
+            if tc == " ":
                 j = i + 1
-                while j < n and row[j] == " ":
+                while j < n and trow[j] == " ":
                     j += 1
                 spans.append(" " * (j - i))
                 i = j
                 continue
-            col = cmap.get(ch, default_col)
+            col = palette[tc]
             j = i + 1
-            buf = [ch]
-            while j < n and row[j] != " " and cmap.get(row[j], default_col) == col:
+            buf = [row[i]]
+            while j < n and trow[j] == tc:
                 buf.append(row[j])
                 j += 1
             spans.append(f'<tspan fill="{col}">{escape("".join(buf))}</tspan>')
@@ -424,11 +444,11 @@ def render_svg(config: dict[str, Any], stats: dict[str, Any], theme_name: str) -
     font_family = "'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
 
     # Left column: Lucario (#448) pixel-art sprite
-    ascii_elems = render_lucario_ascii(theme_name, x=30.0, top_y=84.0, row_h=16.8)
-    caption_y = 468.0
+    ascii_elems = render_lucario_ascii(theme_name, x=28.0, top_y=66.0, row_h=13.5)
+    caption_y = 466.0
     caption_elem = (
         f'  <text x="166" y="{caption_y:.1f}" text-anchor="middle" class="mono" '
-        f'fill="{t["ascii_caption"]}" font-weight="600" letter-spacing="0.6">{escape(CAPTION)}</text>'
+        f'fill="{t["muted"]}" font-weight="400" letter-spacing="0.4">{escape(CAPTION)}</text>'
     )
 
     # Right column: spec panel
@@ -489,20 +509,17 @@ def render_svg(config: dict[str, Any], stats: dict[str, Any], theme_name: str) -
       font-size: {font_size}px;
       text-rendering: geometricPrecision;
     }}
+    .art {{
+      font-family: {font_family};
+      font-size: 9.8px;
+      text-rendering: geometricPrecision;
+    }}
     .small {{
       font-family: {font_family};
       font-size: 11.5px;
       text-rendering: geometricPrecision;
     }}
   </style>
-
-  <defs>
-    <radialGradient id="lucario-aura" cx="50%" cy="48%" r="50%">
-      <stop offset="0%" stop-color="{t['aura']}" stop-opacity="{t['aura_opacity']}"/>
-      <stop offset="65%" stop-color="{t['aura']}" stop-opacity="0.03"/>
-      <stop offset="100%" stop-color="{t['aura']}" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
 
   <!-- Window Container -->
   <rect x="0.75" y="0.75" width="{width_px - 1.5}" height="{height_px - 1.5}" rx="12" ry="12" fill="{t['bg']}" stroke="{t['border']}" stroke-width="1.5"/>
@@ -518,9 +535,8 @@ def render_svg(config: dict[str, Any], stats: dict[str, Any], theme_name: str) -
   <!-- Subtle vertical divider -->
   <line x1="322" y1="{header_h + 18}" x2="322" y2="{height_px - 62}" stroke="{t['divider']}" stroke-width="1" stroke-dasharray="3,4"/>
 
-  <!-- Left Column: Lucario (#448) Aura ASCII -->
-  <ellipse cx="166" cy="256" rx="118" ry="154" fill="url(#lucario-aura)"/>
-  <g id="lucario-ascii" class="mono">
+  <!-- Left Column: Lucario (#448) Classic Terminal ASCII -->
+  <g id="lucario-ascii" class="art">
 {chr(10).join(ascii_elems)}
   </g>
 {caption_elem}

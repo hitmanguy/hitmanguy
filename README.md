@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/dark_mode.svg?v=4">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/light_mode.svg?v=4">
-    <img alt="Sahil Chauhan terminal profile card" src="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/light_mode.svg?v=4" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/dark_mode.svg?v=5">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/light_mode.svg?v=5">
+    <img alt="Sahil Chauhan terminal profile card" src="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/light_mode.svg?v=5" width="100%">
   </picture>
 </p>
 
@@ -44,6 +44,7 @@ Building across hardware-aware systems (computer architecture, robotics, autonom
 | :--- | :--- | :--- |
 | **[Quantized Classifier in a P4 Switch](https://github.com/hitmanguy/ACN-quantized-classifier-p4switch)** | Python, P4, BMv2 | Decision-tree packet classifier compiled to match-action tables; 16/8/6/4-bit accuracy vs. memory trade-off |
 | **[Multilingual Voice Chatbot (`Stark Voice Console`)](https://github.com/hitmanguy/multilingual-voice-chatbot)** | Python, TypeScript | Speech-to-speech chatbot with Whisper STT, NLLB-200 (18 languages), Hugging Face fine-tuned TinyLlama, XTTSv2/gTTS, and React UI |
+| **[ClinicalFlow (`clinicalflow-ecrf-ai`)](https://github.com/hitmanguy/clinicalflow-ecrf-ai)** | TypeScript, Python | AI-powered clinical trial protocol & eCRF validation platform with Next.js 16, FastAPI, Groq, and MongoDB (National Finalist, Hackwise-IEEE) |
 | **[Infineox (`infineox-discord-game`)](https://github.com/hitmanguy/infineox-discord-game)** | TypeScript | Multiplayer prison-escape puzzle & social-deduction RPG Discord bot (2nd Prize, Hacknite Hackathon) |
 | **[Summer Analytics 2025 (`summer-analytics-2025-ml`)](https://github.com/hitmanguy/summer-analytics-2025-ml)** | Python, Pathway, LightGBM | Real-time dynamic parking pricing engine (18k+ rows), AI Planet LightGBM hackathon, and EDA |
 

@@ -5,20 +5,17 @@
       font-size: 13px;
       text-rendering: geometricPrecision;
     }
+    .art {
+      font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 9.8px;
+      text-rendering: geometricPrecision;
+    }
     .small {
       font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
       font-size: 11.5px;
       text-rendering: geometricPrecision;
     }
   </style>
-
-  <defs>
-    <radialGradient id="lucario-aura" cx="50%" cy="48%" r="50%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.17"/>
-      <stop offset="65%" stop-color="#38bdf8" stop-opacity="0.03"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
 
   <!-- Window Container -->
   <rect x="0.75" y="0.75" width="918.5" height="544.5" rx="12" ry="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
@@ -34,33 +31,38 @@
   <!-- Subtle vertical divider -->
   <line x1="322" y1="52" x2="322" y2="484" stroke="#21262d" stroke-width="1" stroke-dasharray="3,4"/>
 
-  <!-- Left Column: Lucario (#448) Aura ASCII -->
-  <ellipse cx="166" cy="256" rx="118" ry="154" fill="url(#lucario-aura)"/>
-  <g id="lucario-ascii" class="mono">
-    <text x="30.0" y="84.0" xml:space="preserve">                 <tspan fill="#3b82f6">++</tspan>                </text>
-    <text x="30.0" y="100.8" xml:space="preserve">           <tspan fill="#3b82f6">+</tspan><tspan fill="#38bdf8">*</tspan>   <tspan fill="#3b82f6">+</tspan><tspan fill="#38bdf8">**</tspan>                </text>
-    <text x="30.0" y="117.6" xml:space="preserve">           <tspan fill="#3b82f6">+</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#3b82f6">++</tspan> <tspan fill="#3b82f6">++</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#3b82f6">+</tspan>               </text>
-    <text x="30.0" y="134.4" xml:space="preserve">            <tspan fill="#3b82f6">++++++</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#3b82f6">+</tspan>            <tspan fill="#c084fc">✧</tspan>  </text>
-    <text x="30.0" y="151.2" xml:space="preserve">  <tspan fill="#c084fc">✧</tspan>         <tspan fill="#3b82f6">+</tspan><tspan fill="#38bdf8">***</tspan><tspan fill="#7dd3fc">#</tspan><tspan fill="#38bdf8">**</tspan><tspan fill="#3b82f6">+++</tspan>             </text>
-    <text x="30.0" y="168.0" xml:space="preserve">            <tspan fill="#3b82f6">+</tspan><tspan fill="#38bdf8">**</tspan><tspan fill="#3b82f6">++</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#3b82f6">++++++</tspan>           </text>
-    <text x="30.0" y="184.8" xml:space="preserve">          <tspan fill="#3b82f6">+</tspan><tspan fill="#38bdf8">***</tspan><tspan fill="#3b82f6">+++</tspan><tspan fill="#7dd3fc">#</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#3b82f6">+++++++</tspan>         </text>
-    <text x="30.0" y="201.6" xml:space="preserve">          <tspan fill="#3b82f6">++++++++++++++++</tspan>         </text>
-    <text x="30.0" y="218.4" xml:space="preserve">     <tspan fill="#3b82f6">+</tspan><tspan fill="#38bdf8">**</tspan>   <tspan fill="#3b82f6">++++++</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#3b82f6">+</tspan>  <tspan fill="#3b82f6">+++++</tspan>         </text>
-    <text x="30.0" y="235.2" xml:space="preserve">   <tspan fill="#3b82f6">++</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#3b82f6">+++</tspan>   <tspan fill="#3b82f6">++</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#7dd3fc">#</tspan><tspan fill="#bae6fd">%%</tspan><tspan fill="#7dd3fc">#</tspan><tspan fill="#3b82f6">++</tspan>    <tspan fill="#3b82f6">++</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#3b82f6">+</tspan>      </text>
-    <text x="30.0" y="252.0" xml:space="preserve">   <tspan fill="#3b82f6">+</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#3b82f6">+++</tspan>   <tspan fill="#3b82f6">++++</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#bae6fd">%</tspan><tspan fill="#7dd3fc">#</tspan><tspan fill="#3b82f6">++++</tspan>  <tspan fill="#3b82f6">++</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#3b82f6">++</tspan>      </text>
-    <text x="30.0" y="268.8" xml:space="preserve">    <tspan fill="#3b82f6">++++</tspan><tspan fill="#38bdf8">**</tspan><tspan fill="#3b82f6">+++</tspan> <tspan fill="#3b82f6">+</tspan><tspan fill="#bae6fd">%%</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#3b82f6">+</tspan> <tspan fill="#3b82f6">+</tspan><tspan fill="#38bdf8">**</tspan><tspan fill="#3b82f6">+++++</tspan><tspan fill="#7dd3fc">##</tspan>     </text>
-    <text x="30.0" y="285.6" xml:space="preserve">       <tspan fill="#3b82f6">++++</tspan>  <tspan fill="#3b82f6">+</tspan><tspan fill="#7dd3fc">#</tspan><tspan fill="#bae6fd">%</tspan><tspan fill="#7dd3fc">#</tspan><tspan fill="#3b82f6">+</tspan>   <tspan fill="#3b82f6">++++++</tspan>  <tspan fill="#38bdf8">*</tspan><tspan fill="#3b82f6">+</tspan>    </text>
-    <text x="30.0" y="302.4" xml:space="preserve">           <tspan fill="#3b82f6">+++</tspan><tspan fill="#38bdf8">**</tspan><tspan fill="#3b82f6">+++++</tspan>       <tspan fill="#38bdf8">*</tspan><tspan fill="#3b82f6">+</tspan>     </text>
-    <text x="30.0" y="319.2" xml:space="preserve">        <tspan fill="#3b82f6">+</tspan><tspan fill="#38bdf8">**</tspan><tspan fill="#7dd3fc">#</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#3b82f6">++++</tspan><tspan fill="#38bdf8">**</tspan><tspan fill="#7dd3fc">#</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#3b82f6">++</tspan>  <tspan fill="#3b82f6">+</tspan><tspan fill="#38bdf8">****</tspan><tspan fill="#3b82f6">+</tspan>    </text>
-    <text x="30.0" y="336.0" xml:space="preserve">       <tspan fill="#3b82f6">+</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#7dd3fc">#</tspan><tspan fill="#38bdf8">***</tspan><tspan fill="#3b82f6">+++</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#7dd3fc">#</tspan><tspan fill="#38bdf8">****</tspan><tspan fill="#3b82f6">++++++</tspan> <tspan fill="#3b82f6">+++</tspan>   </text>
-    <text x="30.0" y="352.8" xml:space="preserve">  <tspan fill="#c084fc">✧</tspan>     <tspan fill="#3b82f6">++</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#3b82f6">+++</tspan>  <tspan fill="#3b82f6">++</tspan><tspan fill="#38bdf8">**</tspan><tspan fill="#3b82f6">+++++</tspan>      <tspan fill="#3b82f6">+</tspan>   </text>
-    <text x="30.0" y="369.6" xml:space="preserve">          <tspan fill="#3b82f6">+++</tspan>     <tspan fill="#3b82f6">+++++</tspan>         <tspan fill="#c084fc">✧</tspan>  </text>
-    <text x="30.0" y="386.4" xml:space="preserve">          <tspan fill="#3b82f6">++++</tspan>       <tspan fill="#3b82f6">+++</tspan>           </text>
-    <text x="30.0" y="403.2" xml:space="preserve">       <tspan fill="#3b82f6">++</tspan><tspan fill="#38bdf8">**</tspan><tspan fill="#3b82f6">+</tspan>          <tspan fill="#3b82f6">+++++</tspan>        </text>
-    <text x="30.0" y="420.0" xml:space="preserve">    <tspan fill="#3b82f6">++++</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#3b82f6">++</tspan>            <tspan fill="#3b82f6">+</tspan><tspan fill="#38bdf8">****</tspan><tspan fill="#3b82f6">+</tspan>      </text>
-    <text x="30.0" y="436.8" xml:space="preserve">                        <tspan fill="#3b82f6">+++++</tspan>      </text>
+  <!-- Left Column: Lucario (#448) Classic Terminal ASCII -->
+  <g id="lucario-ascii" class="art">
+    <text x="28.0" y="66.0" xml:space="preserve">                      <tspan fill="#6e7681">(</tspan><tspan fill="#adbac7">J</tspan><tspan fill="#6e7681">(</tspan>                     </text>
+    <text x="28.0" y="79.5" xml:space="preserve">             <tspan fill="#6e7681">)</tspan><tspan fill="#adbac7">v</tspan>       <tspan fill="#adbac7">cdQ</tspan><tspan fill="#6e7681">&lt;</tspan>                    </text>
+    <text x="28.0" y="93.0" xml:space="preserve">             <tspan fill="#6e7681">_</tspan><tspan fill="#e6edf3">h</tspan><tspan fill="#adbac7">Ou</tspan>    <tspan fill="#adbac7">xQq</tspan><tspan fill="#e6edf3">d</tspan><tspan fill="#6e7681">f</tspan>                    </text>
+    <text x="28.0" y="106.5" xml:space="preserve">             <tspan fill="#6e7681">+</tspan><tspan fill="#adbac7">vxu</tspan><tspan fill="#6e7681">t~</tspan>  <tspan fill="#6e7681">/(t</tspan><tspan fill="#adbac7">wU</tspan><tspan fill="#6e7681">+</tspan>                   </text>
+    <text x="28.0" y="120.0" xml:space="preserve">              <tspan fill="#6e7681">irjj</tspan><tspan fill="#adbac7">ururQnJX</tspan><tspan fill="#6e7681">?</tspan>                   </text>
+    <text x="28.0" y="133.5" xml:space="preserve">               <tspan fill="#6e7681">1</tspan><tspan fill="#adbac7">QL0Odp</tspan><tspan fill="#e6edf3">db</tspan><tspan fill="#adbac7">Zzc</tspan><tspan fill="#6e7681">[[</tspan>                 </text>
+    <text x="28.0" y="147.0" xml:space="preserve">              <tspan fill="#6e7681">-</tspan><tspan fill="#adbac7">QZwZp00znvccc</tspan><tspan fill="#6e7681">)1|/</tspan>              </text>
+    <text x="28.0" y="160.5" xml:space="preserve">             <tspan fill="#6e7681">j</tspan><tspan fill="#adbac7">ummOL</tspan><tspan fill="#6e7681">f</tspan><tspan fill="#adbac7">v</tspan><tspan fill="#6e7681">]</tspan><tspan fill="#f85149">@</tspan><tspan fill="#e6edf3">$</tspan><tspan fill="#adbac7">cccY</tspan><tspan fill="#6e7681">/?t|t/-</tspan>           </text>
+    <text x="28.0" y="174.0" xml:space="preserve">           <tspan fill="#6e7681">1</tspan><tspan fill="#adbac7">nOmCCXcvYz</tspan><tspan fill="#e6edf3">h</tspan><tspan fill="#adbac7">LXYU</tspan><tspan fill="#6e7681">(]?)</tspan><tspan fill="#adbac7">nvcv</tspan><tspan fill="#6e7681">?</tspan>          </text>
+    <text x="28.0" y="187.5" xml:space="preserve">            <tspan fill="#6e7681">|tt</tspan><tspan fill="#adbac7">rxrnxnuvrn</tspan><tspan fill="#6e7681">j(]f/]</tspan><tspan fill="#adbac7">xzzXz</tspan><tspan fill="#6e7681">_</tspan>         </text>
+    <text x="28.0" y="201.0" xml:space="preserve">            <tspan fill="#6e7681">-)tt()|</tspan><tspan fill="#adbac7">rx</tspan><tspan fill="#6e7681">j</tspan><tspan fill="#adbac7">YX</tspan><tspan fill="#6e7681">&lt;i</tspan>  <tspan fill="#6e7681">]11]{ff(~</tspan>         </text>
+    <text x="28.0" y="214.5" xml:space="preserve"> <tspan fill="#6e7681">it</tspan><tspan fill="#adbac7">zcU0n</tspan><tspan fill="#6e7681">|</tspan>      <tspan fill="#6e7681">1f</tspan><tspan fill="#adbac7">Jp</tspan><tspan fill="#e6edf3">d@</tspan><tspan fill="#adbac7">w</tspan><tspan fill="#e6edf3">$$h</tspan><tspan fill="#adbac7">X</tspan><tspan fill="#6e7681">]</tspan>          <tspan fill="#6e7681">}</tspan><tspan fill="#adbac7">XQ</tspan><tspan fill="#6e7681">t</tspan>     </text>
+    <text x="28.0" y="228.0" xml:space="preserve"><tspan fill="#6e7681">+</tspan><tspan fill="#adbac7">nLOz</tspan><tspan fill="#6e7681">j[//</tspan>     <tspan fill="#6e7681">j</tspan><tspan fill="#adbac7">QuC</tspan><tspan fill="#e6edf3">*$h$$</tspan><tspan fill="#adbac7">0Qqvx</tspan><tspan fill="#6e7681">+</tspan>      <tspan fill="#6e7681">/</tspan><tspan fill="#adbac7">JCCvX</tspan><tspan fill="#6e7681">)</tspan>    </text>
+    <text x="28.0" y="241.5" xml:space="preserve"> <tspan fill="#adbac7">nC</tspan><tspan fill="#6e7681">r|j</tspan><tspan fill="#adbac7">v</tspan><tspan fill="#6e7681">|</tspan>     <tspan fill="#6e7681">t</tspan><tspan fill="#adbac7">c</tspan><tspan fill="#6e7681">ffj</tspan><tspan fill="#adbac7">JZ</tspan><tspan fill="#e6edf3">h$$</tspan><tspan fill="#adbac7">cCU</tspan><tspan fill="#6e7681">|</tspan><tspan fill="#adbac7">cU</tspan><tspan fill="#6e7681">(</tspan>    <tspan fill="#6e7681">[</tspan><tspan fill="#adbac7">X0Cxr</tspan><tspan fill="#6e7681">/-</tspan>    </text>
+    <text x="28.0" y="255.0" xml:space="preserve">  <tspan fill="#6e7681">tt</tspan><tspan fill="#adbac7">cXXXJX</tspan>  <tspan fill="#adbac7">ULr</tspan><tspan fill="#6e7681">j</tspan>  <tspan fill="#6e7681">~</tspan><tspan fill="#e6edf3">$$$</tspan><tspan fill="#adbac7">qU</tspan><tspan fill="#6e7681">t}</tspan> <tspan fill="#6e7681">]</tspan><tspan fill="#adbac7">UZYcv</tspan><tspan fill="#6e7681">r</tspan><tspan fill="#adbac7">zxJCvw</tspan><tspan fill="#e6edf3">B</tspan><tspan fill="#adbac7">d</tspan>    </text>
+    <text x="28.0" y="268.5" xml:space="preserve">    <tspan fill="#6e7681">[[//</tspan><tspan fill="#adbac7">Qpw0z</tspan><tspan fill="#6e7681">{</tspan>   <tspan fill="#6e7681">[</tspan><tspan fill="#adbac7">p</tspan><tspan fill="#e6edf3">##M</tspan><tspan fill="#6e7681">/</tspan>      <tspan fill="#6e7681">/</tspan><tspan fill="#adbac7">pZJzv</tspan><tspan fill="#6e7681">f/|}</tspan><tspan fill="#adbac7">JO</tspan><tspan fill="#e6edf3">*</tspan><tspan fill="#adbac7">mr</tspan>  </text>
+    <text x="28.0" y="282.0" xml:space="preserve">        <tspan fill="#6e7681">+[</tspan>     <tspan fill="#6e7681">{t</tspan><tspan fill="#adbac7">p</tspan><tspan fill="#e6edf3">$M8</tspan><tspan fill="#adbac7">CO</tspan><tspan fill="#6e7681">t]_</tspan>    <tspan fill="#6e7681">?j{??</tspan>           </text>
+    <text x="28.0" y="295.5" xml:space="preserve">           <tspan fill="#adbac7">QzYnnvnQnmnrvcLYY</tspan><tspan fill="#6e7681">|</tspan>          <tspan fill="#adbac7">Qmmz</tspan>   </text>
+    <text x="28.0" y="309.0" xml:space="preserve">         <tspan fill="#adbac7">Lw</tspan><tspan fill="#e6edf3">bdd</tspan><tspan fill="#adbac7">d0v</tspan><tspan fill="#6e7681">t(/j</tspan><tspan fill="#adbac7">YYQp</tspan><tspan fill="#e6edf3">dbb</tspan><tspan fill="#adbac7">ZY</tspan><tspan fill="#6e7681">+</tspan>     <tspan fill="#adbac7">YYpwmQ0z</tspan><tspan fill="#6e7681">/</tspan> </text>
+    <text x="28.0" y="322.5" xml:space="preserve">       <tspan fill="#6e7681">t</tspan><tspan fill="#adbac7">u</tspan><tspan fill="#e6edf3">b</tspan><tspan fill="#adbac7">dqqqwJzcXUUQ</tspan><tspan fill="#e6edf3">b</tspan><tspan fill="#adbac7">dqqqwUQv</tspan><tspan fill="#6e7681">&lt;</tspan><tspan fill="#adbac7">cuYYJJr</tspan><tspan fill="#6e7681">?]tt</tspan><tspan fill="#adbac7">zU</tspan><tspan fill="#6e7681">f</tspan></text>
+    <text x="28.0" y="336.0" xml:space="preserve">       <tspan fill="#6e7681">t</tspan><tspan fill="#adbac7">Y00qq0UYc</tspan><tspan fill="#6e7681">(?|</tspan><tspan fill="#adbac7">nv0q</tspan><tspan fill="#e6edf3">d</tspan><tspan fill="#adbac7">wwYXXU</tspan><tspan fill="#6e7681">f/</tspan><tspan fill="#adbac7">uuu</tspan><tspan fill="#6e7681">__</tspan>     <tspan fill="#6e7681">?/{</tspan></text>
+    <text x="28.0" y="349.5" xml:space="preserve">         <tspan fill="#6e7681">)</tspan><tspan fill="#adbac7">xnnxx</tspan><tspan fill="#6e7681">t</tspan><tspan fill="#adbac7">v</tspan>     <tspan fill="#6e7681">)</tspan><tspan fill="#adbac7">xzYYXXvxu</tspan><tspan fill="#6e7681">&gt;</tspan>             </text>
+    <text x="28.0" y="363.0" xml:space="preserve">           <tspan fill="#6e7681">&lt;?111</tspan>         <tspan fill="#6e7681">11)</tspan><tspan fill="#adbac7">nc</tspan><tspan fill="#6e7681">j{</tspan>              </text>
+    <text x="28.0" y="376.5" xml:space="preserve">            <tspan fill="#6e7681">]/f)_</tspan>           <tspan fill="#6e7681">[t</tspan><tspan fill="#adbac7">zzc</tspan><tspan fill="#6e7681">t</tspan>            </text>
+    <text x="28.0" y="390.0" xml:space="preserve">       <tspan fill="#6e7681">{</tspan><tspan fill="#adbac7">r</tspan><tspan fill="#6e7681">r</tspan><tspan fill="#adbac7">Xzu</tspan><tspan fill="#6e7681">t}{</tspan>              <tspan fill="#6e7681">/j</tspan><tspan fill="#adbac7">zcux</tspan>          </text>
+    <text x="28.0" y="403.5" xml:space="preserve">   <tspan fill="#6e7681">ft</tspan><tspan fill="#adbac7">YY0CppZ</tspan><tspan fill="#6e7681">1</tspan>                  <tspan fill="#6e7681">~</tspan><tspan fill="#adbac7">n0mm0QYc</tspan>      </text>
+    <text x="28.0" y="417.0" xml:space="preserve">  <tspan fill="#6e7681">+</tspan><tspan fill="#adbac7">n</tspan><tspan fill="#6e7681">)</tspan><tspan fill="#adbac7">n</tspan><tspan fill="#6e7681">|</tspan><tspan fill="#adbac7">zcx</tspan><tspan fill="#6e7681">|}</tspan>                    <tspan fill="#6e7681">}</tspan><tspan fill="#adbac7">QmQCwOCU</tspan><tspan fill="#6e7681">+</tspan>    </text>
+    <text x="28.0" y="430.5" xml:space="preserve">                                 <tspan fill="#6e7681">?ff[ff([</tspan>     </text>
   </g>
-  <text x="166" y="468.0" text-anchor="middle" class="mono" fill="#79c0ff" font-weight="600" letter-spacing="0.6">[ #448 LUCARIO ]</text>
+  <text x="166" y="466.0" text-anchor="middle" class="mono" fill="#6e7681" font-weight="400" letter-spacing="0.4">#448 lucario</text>
 
   <!-- Right Column: Spec Panel -->
   <g class="mono">
@@ -81,8 +83,8 @@
   <text x="342" y="362.0" xml:space="preserve"><tspan fill="#30363d">. </tspan><tspan fill="#e3b341">Portfolio:</tspan><tspan fill="#30363d"> ..................................... </tspan><tspan fill="#6e7681">coming soon</tspan></text>
   <text x="342" y="398.0" xml:space="preserve"><tspan fill="#21262d">- </tspan><tspan fill="#8b949e" font-weight="600">GitHub Stats</tspan><tspan fill="#21262d"> -----------------------------------------------</tspan></text>
   <text x="342" y="416.0" xml:space="preserve"><tspan fill="#30363d">. </tspan><tspan fill="#e3b341">Repos:</tspan><tspan fill="#30363d"> ........ </tspan><tspan fill="#e6edf3">20 (Pub:13)</tspan><tspan fill="#21262d"> | </tspan><tspan fill="#e3b341">Stars:</tspan><tspan fill="#30363d"> ..................... </tspan><tspan fill="#e6edf3">1</tspan></text>
-  <text x="342" y="434.0" xml:space="preserve"><tspan fill="#30363d">. </tspan><tspan fill="#e3b341">Commits:</tspan><tspan fill="#30363d"> .............. </tspan><tspan fill="#e6edf3">481</tspan><tspan fill="#21262d"> | </tspan><tspan fill="#e3b341">Followers:</tspan><tspan fill="#30363d"> ................. </tspan><tspan fill="#e6edf3">6</tspan></text>
-  <text x="342" y="452.0" xml:space="preserve"><tspan fill="#30363d">. </tspan><tspan fill="#e3b341">Lines of Code:</tspan><tspan fill="#30363d"> .......... </tspan><tspan fill="#e6edf3">430,639 </tspan><tspan fill="#30363d">(</tspan><tspan fill="#3fb950">2,231,383++</tspan><tspan fill="#30363d">, </tspan><tspan fill="#f85149">1,800,744--</tspan><tspan fill="#30363d">)</tspan></text>
+  <text x="342" y="434.0" xml:space="preserve"><tspan fill="#30363d">. </tspan><tspan fill="#e3b341">Commits:</tspan><tspan fill="#30363d"> .............. </tspan><tspan fill="#e6edf3">482</tspan><tspan fill="#21262d"> | </tspan><tspan fill="#e3b341">Followers:</tspan><tspan fill="#30363d"> ................. </tspan><tspan fill="#e6edf3">6</tspan></text>
+  <text x="342" y="452.0" xml:space="preserve"><tspan fill="#30363d">. </tspan><tspan fill="#e3b341">Lines of Code:</tspan><tspan fill="#30363d"> .......... </tspan><tspan fill="#e6edf3">429,296 </tspan><tspan fill="#30363d">(</tspan><tspan fill="#3fb950">2,231,551++</tspan><tspan fill="#30363d">, </tspan><tspan fill="#f85149">1,802,255--</tspan><tspan fill="#30363d">)</tspan></text>
   </g>
 
   <!-- Footer Quote Bar -->
