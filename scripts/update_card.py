@@ -25,38 +25,109 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "profile_config.json"
 ASSETS_DIR = ROOT / "assets"
 
-ASCII_ART = [
-    "         |   |   |   |   |         ",
-    "     .---+---+---+---+---+---.     ",
-    " __  |  .-----------------.  |  __ ",
-    "|__|_|  |  o           o  |  |_|__|",
-    " __| |  |  |\\  .---.  /|  |  | |__ ",
-    "|__|_|  |  | \\/  ^  \\/ |  |  |_|__|",
-    " __| |  |  +--X (o) X--+  |  | |__ ",
-    "|__|_|  |  | /\\  v  /\\ |  |  |_|__|",
-    " __| |  |  |/  '---'  \\|  |  | |__ ",
-    "|__|_|  |  |           |  |  |_|__|",
-    " __| |  |  o===.===.===o  |  | |__ ",
-    "|__|_|  |      | | |      |  |_|__|",
-    " __| |  |  .---+-+-+---.  |  | |__ ",
-    "|__|_|  |  |  /\\   /\\  |  |  |_|__|",
-    " __| |  |  | /  \\_/  \\ |  |  | |__ ",
-    "|__|_|  |  | \\  / \\  / |  |  |_|__|",
-    " __| |  |  |  \\/   \\/  |  |  | |__ ",
-    "|__|_|  |  '---+-+-+---'  |  |_|__|",
-    " __| |  |  o   | | |   o  |  | |__ ",
-    "|__|_|  '-----------------'  |_|__|",
-    "     '---o---o---o---o---o---'     ",
-    "         |   |   |   |   |         ",
+LUCARIO_PALETTE_LIGHT: dict[str, str] = {
+    "a": "#5a5a5a",
+    "b": "#101010",
+    "c": "#29739c",
+    "d": "#393939",
+    "e": "#4a9cee",
+    "f": "#838383",
+    "g": "#104a7b",
+    "h": "#e6e69c",
+    "i": "#b4b462",
+    "j": "#ffffff",
+    "k": "#d5d5d5",
+    "l": "#de4141",
+    "m": "#a43131",
+}
+
+# Lift darkest outline slightly on dark mode so ears/mask stay crisp on #0d1117
+LUCARIO_PALETTE_DARK: dict[str, str] = {
+    "a": "#5a5a5a",
+    "b": "#233044",
+    "c": "#29739c",
+    "d": "#393939",
+    "e": "#4a9cee",
+    "f": "#838383",
+    "g": "#104a7b",
+    "h": "#e6e69c",
+    "i": "#b4b462",
+    "j": "#ffffff",
+    "k": "#d5d5d5",
+    "l": "#de4141",
+    "m": "#a43131",
+}
+
+LUCARIO_SPRITE: list[str] = [
+    ".......................g......................",
+    "......................geg.....................",
+    "......................geg.....................",
+    ".............gg.......geeb....................",
+    ".............beg.....ceeeb....................",
+    ".............beeg....geeeg....................",
+    ".............beecg...ggeecb...................",
+    ".............bedcb...gddecb...................",
+    "..............bddcb..gddecb...................",
+    "..............badgdddgcdccb...................",
+    "..............bcgdaaagecccb...................",
+    "...............beafaeeeeecab..................",
+    "...............baffeeeeeeaabd.................",
+    "..............deffaeeeeeaaaabd................",
+    "..............baffeeeeaaaaaabddd..............",
+    "..............bfffefaaabaaaaabddd.............",
+    "..............dffffaabmjaaaaabdddd............",
+    ".............dffffabmbljaaacbdddddb...........",
+    "............dffffaaalljaaaccbbddaaab..........",
+    "...........daffaaaaaaaaacccbdbdaaaab..........",
+    "...........baaaaaacccccccccbddbaaaaab.........",
+    "............bbbcccccddcccgbdddbaaaaab.........",
+    "............daabbbbbcccgbb.bdddbaaaab.........",
+    "............bdaaadagggcb....bdddbaadb.........",
+    "....aaa......bbddbbiccchbb...bbb.bbb..........",
+    "..bddffd........bhhdidhhib............aa......",
+    ".bffadfad......badihhhhihhbb........dbffd.....",
+    ".bdffabad.....affbbihhhidaaab......dafdfad....",
+    "bffadabb......dfbjjkfhhdffagb......bfffbad....",
+    "baffabad......daabkkdhhiffgcd.....bfadfaab....",
+    ".dabbaad.....gcbaabbhhhdaagccd....bfffbad.....",
+    ".daaaaaad....gccbbdhhhhdaabged..ddabffaada....",
+    "..daaaaaad..gecg..bhhhiidb.beegdcdaaaaaakd....",
+    "...baaaaeecgecb...bihidd....beeeaaaaaaakjja...",
+    "....bbaaeeeeeb...biiiid......gecaaaaaabddkka..",
+    "......bbaeecb....biiiid......beeecabbb...ddd..",
+    "........bbbg....biiiiiib......bdbbb...........",
+    "...............baihhidaabb....................",
+    ".............bdaadhdhaaaagbb............cc....",
+    "...........cgegaaadaaaaadeeeb..........ceeg...",
+    "..........ceeeeddaaaaaddeeeeeb........ceeeeg..",
+    ".........ceeeeeecbbbdcceeeeeceb.....ggeeecccg.",
+    "........geeeeeeecccccceeeeeeecb...ggeeecccccg.",
+    "........geeeeeecccccceeeeeeececbggcccccbbccccg",
+    ".......gceeeeeeccccccceeeeeecccbccccccb..bbccg",
+    ".......gceeeeeccgbbccceeeeeccccbccccbb.....bcg",
+    ".......gccceeccccg.bgcceeeecccccbggg........bb",
+    "........gccccccccg...bccecccccccb.............",
+    ".........bcccccgg.....bgccccccccb.............",
+    "..........bbbbbb........bccccgbb..............",
+    "...........bdddd.........bbbgaad..............",
+    "............bdddb..........daaad..............",
+    "............bdddb...........baaaa.............",
+    "...........bdddb.............baaad............",
+    "..........dadddd..............daaad...........",
+    ".......bddfaadb...............ddaaad..........",
+    ".....bdfffffad.................baaffaa........",
+    "...bdffadfffb..................bafffffad......",
+    "..bfdfaffffab...................dfffffffd.....",
+    "..badadffabb....................bffaffaffb....",
+    "...bbbbbbb......................daffdffdab....",
+    ".................................baadaadb.....",
+    "..................................bbbbbd......",
 ]
 
-CAPTION = "[ SILICON <-> INTELLIGENCE ]"
+CAPTION = "[ #448 LUCARIO ]"
 
 # Line width in monospace characters for the right-hand spec panel
 SPEC_WIDTH = 62
-
-# Approximate core-zone rows (0-indexed) colored with the accent tint
-ACCENT_ASCII_ROWS = {4, 5, 6, 7, 8, 13, 14, 15, 16}
 
 THEMES: dict[str, dict[str, str]] = {
     "dark": {
@@ -70,7 +141,9 @@ THEMES: dict[str, dict[str, str]] = {
         "dot_g": "#3fb950",
         "ascii_frame": "#58a6ff",
         "ascii_core": "#d2a8ff",
-        "ascii_caption": "#7ee787",
+        "ascii_caption": "#79c0ff",
+        "aura": "#38bdf8",
+        "aura_opacity": "0.17",
         "title": "#e6edf3",
         "section": "#8b949e",
         "key_primary": "#58a6ff",
@@ -94,7 +167,9 @@ THEMES: dict[str, dict[str, str]] = {
         "dot_g": "#1a7f37",
         "ascii_frame": "#0969da",
         "ascii_core": "#8250df",
-        "ascii_caption": "#1a7f37",
+        "ascii_caption": "#0969da",
+        "aura": "#0ea5e9",
+        "aura_opacity": "0.11",
         "title": "#1f2328",
         "section": "#57606a",
         "key_primary": "#0969da",
@@ -363,6 +438,35 @@ def make_loc_row(stats: dict[str, Any], theme: dict[str, str], width: int = SPEC
     )
 
 
+def render_lucario_sprite(theme_name: str, center_x: float = 164.0, top_y: float = 68.0, px: float = 5.6) -> list[str]:
+    palette = LUCARIO_PALETTE_DARK if theme_name == "dark" else LUCARIO_PALETTE_LIGHT
+    sprite_w = len(LUCARIO_SPRITE[0])
+    start_x = center_x - (sprite_w * px) / 2.0
+    elems: list[str] = []
+    # Run-length encode horizontal pixels per row for compact, crisp SVG output
+    for y_idx, row in enumerate(LUCARIO_SPRITE):
+        y = top_y + y_idx * px
+        x_idx = 0
+        n = len(row)
+        while x_idx < n:
+            ch = row[x_idx]
+            if ch == ".":
+                x_idx += 1
+                continue
+            run_end = x_idx + 1
+            while run_end < n and row[run_end] == ch:
+                run_end += 1
+            run_w = (run_end - x_idx) * px
+            color = palette[ch]
+            x = start_x + x_idx * px
+            # +0.15px overlap prevents hairline anti-aliasing seams between rects
+            elems.append(
+                f'    <rect x="{x:.2f}" y="{y:.2f}" width="{run_w + 0.15:.2f}" height="{px + 0.15:.2f}" fill="{color}"/>'
+            )
+            x_idx = run_end
+    return elems
+
+
 def render_svg(config: dict[str, Any], stats: dict[str, Any], theme_name: str) -> str:
     t = THEMES[theme_name]
     width_px = 920
@@ -372,19 +476,12 @@ def render_svg(config: dict[str, Any], stats: dict[str, Any], theme_name: str) -
     line_h = 18.0
     font_family = "'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
 
-    # Left column: ASCII silicon die
-    ascii_x = 22
-    ascii_y_start = 66
-    ascii_elements: list[str] = []
-    for idx, line in enumerate(ASCII_ART):
-        y = ascii_y_start + idx * line_h
-        color = t["ascii_core"] if idx in ACCENT_ASCII_ROWS else t["ascii_frame"]
-        ascii_elements.append(
-            f'  <text x="{ascii_x}" y="{y:.1f}" fill="{color}" xml:space="preserve">{escape(line)}</text>'
-        )
-    caption_y = ascii_y_start + (len(ASCII_ART) + 0.7) * line_h
-    ascii_elements.append(
-        f'  <text x="172" y="{caption_y:.1f}" text-anchor="middle" fill="{t["ascii_caption"]}" font-weight="600" xml:space="preserve">{escape(CAPTION)}</text>'
+    # Left column: Lucario (#448) pixel-art sprite
+    sprite_elems = render_lucario_sprite(theme_name, center_x=166.0, top_y=66.0, px=5.65)
+    caption_y = 456.0
+    caption_elem = (
+        f'  <text x="166" y="{caption_y:.1f}" text-anchor="middle" class="mono" '
+        f'fill="{t["ascii_caption"]}" font-weight="600" letter-spacing="0.6">{escape(CAPTION)}</text>'
     )
 
     # Right column: spec panel
@@ -400,7 +497,7 @@ def render_svg(config: dict[str, Any], stats: dict[str, Any], theme_name: str) -
 
     rows: list[str] = [
         f'<tspan fill="{t["title"]}" font-weight="700">{escape(handle)}</tspan><tspan fill="{t["divider"]}"> {header_dashes}</tspan>',
-        make_kv_row("Institute", config["institute"], t["key_primary"], t["value"], t["dots"]),
+        make_kv_row("Focus", config["focus"], t["key_primary"], t["value"], t["dots"]),
         make_kv_row("Location", config["location"], t["key_primary"], t["value"], t["dots"]),
         make_kv_row("Tracks", config["tracks"], t["key_primary"], t["value"], t["dots"]),
         make_kv_row("Languages", config["languages"], t["key_primary"], t["value"], t["dots"]),
@@ -434,7 +531,7 @@ def render_svg(config: dict[str, Any], stats: dict[str, Any], theme_name: str) -
         )
 
     # Quote footer
-    quote_line = f'"{config["quote"]}"  — {config["quote_source"]}'
+    quote_line = f'"{config["quote"]}"  - {config["quote_source"]}'
     updated = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width_px}" height="{height_px}" viewBox="0 0 {width_px} {height_px}" role="img" aria-label="Sahil Chauhan GitHub profile card">
@@ -451,6 +548,14 @@ def render_svg(config: dict[str, Any], stats: dict[str, Any], theme_name: str) -
     }}
   </style>
 
+  <defs>
+    <radialGradient id="lucario-aura" cx="50%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="{t['aura']}" stop-opacity="{t['aura_opacity']}"/>
+      <stop offset="65%" stop-color="{t['aura']}" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="{t['aura']}" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
   <!-- Window Container -->
   <rect x="0.75" y="0.75" width="{width_px - 1.5}" height="{height_px - 1.5}" rx="12" ry="12" fill="{t['bg']}" stroke="{t['border']}" stroke-width="1.5"/>
 
@@ -465,10 +570,12 @@ def render_svg(config: dict[str, Any], stats: dict[str, Any], theme_name: str) -
   <!-- Subtle vertical divider -->
   <line x1="322" y1="{header_h + 18}" x2="322" y2="{height_px - 62}" stroke="{t['divider']}" stroke-width="1" stroke-dasharray="3,4"/>
 
-  <!-- Left Column: Original Silicon Die ASCII -->
-  <g class="mono">
-{chr(10).join(ascii_elements)}
+  <!-- Left Column: Lucario (#448) Aura & Pixel Sprite -->
+  <ellipse cx="166" cy="252" rx="116" ry="152" fill="url(#lucario-aura)"/>
+  <g id="lucario-sprite" shape-rendering="crispEdges">
+{chr(10).join(sprite_elems)}
   </g>
+{caption_elem}
 
   <!-- Right Column: Spec Panel -->
   <g class="mono">

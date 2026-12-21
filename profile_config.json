@@ -1,14 +1,14 @@
 {
   "username": "hitmanguy",
-  "handle": "sahil@iiitb",
-  "institute": "IIIT Bangalore",
+  "handle": "sahil@hitmanguy",
+  "focus": "Hardware-Aware AI & Systems",
   "location": "Bengaluru, India",
   "tracks": "ECE (Hardware/Arch) | CSE (AI/Systems)",
   "languages": "Python, C/C++, TypeScript, MATLAB, P4",
   "tooling": "ROS 2, Simulink, PyTorch, Linux, Git",
   "hobbies_software": "ML Systems, P4 Networking, Voice AI",
   "hobbies_hardware": "RISC-V Arch, Autonomous Vehicles, DSP",
-  "favorite_track": "End of Time — Alan Walker",
+  "favorite_track": "End of Time - Alan Walker",
   "quote": "I wish I could love a moment for the first time again.",
   "quote_source": "Until Then",
   "contact": {

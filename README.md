@@ -1,24 +1,24 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/dark_mode.svg?v=2">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/light_mode.svg?v=2">
-    <img alt="Sahil Chauhan — IIIT Bangalore terminal profile card" src="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/light_mode.svg?v=2" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/dark_mode.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/light_mode.svg?v=3">
+    <img alt="Sahil Chauhan terminal profile card" src="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/light_mode.svg?v=3" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <samp>
-    IIIT Bangalore
-    &nbsp;·&nbsp;
+    Bengaluru, India
+    &nbsp;&middot;&nbsp;
     <a href="mailto:csahil1606@gmail.com">csahil1606@gmail.com</a>
     <!-- Ready to uncomment when links are available:
-    &nbsp;·&nbsp;
+    &nbsp;&middot;&nbsp;
     <a href="https://your-portfolio-url">portfolio</a>
-    &nbsp;·&nbsp;
+    &nbsp;&middot;&nbsp;
     <a href="https://linkedin.com/in/your-handle">linkedin</a>
-    &nbsp;·&nbsp;
+    &nbsp;&middot;&nbsp;
     <a href="https://scholar.google.com/citations?user=YOUR_ID">scholar</a>
-    &nbsp;·&nbsp;
+    &nbsp;&middot;&nbsp;
     <a href="https://link-to-cv">cv</a>
     -->
   </samp>
@@ -26,7 +26,7 @@
 
 ---
 
-At **IIIT Bangalore**, building across both **ECE** (computer architecture, signal estimation, robotics, autonomous vehicles) and **CSE** (programmable networking, quantized ML, speech/AI systems). Interested in problems where hardware constraints and intelligent software meet.
+Building across hardware-aware systems (computer architecture, robotics, autonomous vehicles, signal processing) and intelligent software (programmable networking, quantized ML, voice AI). Most drawn to problems where physical constraints and machine learning meet.
 
 ### Selected Work
 
@@ -44,8 +44,8 @@ At **IIIT Bangalore**, building across both **ECE** (computer architecture, sign
 | :--- | :--- | :--- |
 | **[Quantized Classifier in a P4 Switch](https://github.com/hitmanguy/ACN-quantized-classifier-p4switch)** | Python, P4, BMv2 | Decision-tree packet classifier compiled to match-action tables; 16/8/6/4-bit accuracy vs. memory trade-off |
 | **[Multilingual Voice Chatbot (`Stark Voice Console`)](https://github.com/hitmanguy/multilingual-voice-chatbot)** | Python, TypeScript | Speech-to-speech chatbot with Whisper STT, NLLB-200 (18 languages), Hugging Face fine-tuned TinyLlama, XTTSv2/gTTS, and React UI |
-| **[Infineox (`infineox-discord-game`)](https://github.com/hitmanguy/infineox-discord-game)** | TypeScript | Multiplayer prison-escape puzzle & social-deduction RPG Discord bot (2nd Prize, IIIT Bangalore Hacknite) |
-| **[Summer Analytics 2025 (`summer-analytics-2025-ml`)](https://github.com/hitmanguy/summer-analytics-2025-ml)** | Python, Pathway, LightGBM | IIT Guwahati ML portfolio: real-time dynamic parking pricing engine (18k+ rows), AI Planet LightGBM hackathon, and EDA |
+| **[Infineox (`infineox-discord-game`)](https://github.com/hitmanguy/infineox-discord-game)** | TypeScript | Multiplayer prison-escape puzzle & social-deduction RPG Discord bot (2nd Prize, Hacknite Hackathon) |
+| **[Summer Analytics 2025 (`summer-analytics-2025-ml`)](https://github.com/hitmanguy/summer-analytics-2025-ml)** | Python, Pathway, LightGBM | Real-time dynamic parking pricing engine (18k+ rows), AI Planet LightGBM hackathon, and EDA |
 
 ---
 
