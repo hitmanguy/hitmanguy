@@ -30,7 +30,7 @@ Building across hardware-aware systems (computer architecture, VLSI, robotics, a
 
 ### Selected Work
 
-#### Top 4 Featured Projects (2 ECE + 2 CSE)
+#### Top 4 Featured Projects
 
 | Track | Project | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
