@@ -70,13 +70,13 @@
   <text x="342" y="334.0" xml:space="preserve"><tspan fill="#d0d7de">. </tspan><tspan fill="#9a6700">LinkedIn:</tspan><tspan fill="#d0d7de"> ...................................... </tspan><tspan fill="#8c959f">coming soon</tspan></text>
   <text x="342" y="352.0" xml:space="preserve"><tspan fill="#d0d7de">. </tspan><tspan fill="#9a6700">Portfolio:</tspan><tspan fill="#d0d7de"> ..................................... </tspan><tspan fill="#8c959f">coming soon</tspan></text>
   <text x="342" y="388.0" xml:space="preserve"><tspan fill="#d8dee4">- </tspan><tspan fill="#57606a" font-weight="600">GitHub Stats</tspan><tspan fill="#d8dee4"> -----------------------------------------------</tspan></text>
-  <text x="342" y="406.0" xml:space="preserve"><tspan fill="#d0d7de">. </tspan><tspan fill="#9a6700">Repos:</tspan><tspan fill="#d0d7de"> ........ </tspan><tspan fill="#1f2328">20 (Pub:14)</tspan><tspan fill="#d8dee4"> | </tspan><tspan fill="#9a6700">Stars:</tspan><tspan fill="#d0d7de"> ..................... </tspan><tspan fill="#1f2328">1</tspan></text>
-  <text x="342" y="424.0" xml:space="preserve"><tspan fill="#d0d7de">. </tspan><tspan fill="#9a6700">Commits:</tspan><tspan fill="#d0d7de"> .............. </tspan><tspan fill="#1f2328">463</tspan><tspan fill="#d8dee4"> | </tspan><tspan fill="#9a6700">Followers:</tspan><tspan fill="#d0d7de"> ................. </tspan><tspan fill="#1f2328">6</tspan></text>
-  <text x="342" y="442.0" xml:space="preserve"><tspan fill="#d0d7de">. </tspan><tspan fill="#9a6700">Lines of Code:</tspan><tspan fill="#d0d7de"> .......... </tspan><tspan fill="#1f2328">785,608 </tspan><tspan fill="#d0d7de">(</tspan><tspan fill="#1a7f37">2,199,615++</tspan><tspan fill="#d0d7de">, </tspan><tspan fill="#cf222e">1,414,007--</tspan><tspan fill="#d0d7de">)</tspan></text>
+  <text x="342" y="406.0" xml:space="preserve"><tspan fill="#d0d7de">. </tspan><tspan fill="#9a6700">Repos:</tspan><tspan fill="#d0d7de"> ........ </tspan><tspan fill="#1f2328">13 (Pub:13)</tspan><tspan fill="#d8dee4"> | </tspan><tspan fill="#9a6700">Stars:</tspan><tspan fill="#d0d7de"> ..................... </tspan><tspan fill="#1f2328">1</tspan></text>
+  <text x="342" y="424.0" xml:space="preserve"><tspan fill="#d0d7de">. </tspan><tspan fill="#9a6700">Commits:</tspan><tspan fill="#d0d7de"> .............. </tspan><tspan fill="#1f2328">397</tspan><tspan fill="#d8dee4"> | </tspan><tspan fill="#9a6700">Followers:</tspan><tspan fill="#d0d7de"> ................. </tspan><tspan fill="#1f2328">6</tspan></text>
+  <text x="342" y="442.0" xml:space="preserve"><tspan fill="#d0d7de">. </tspan><tspan fill="#9a6700">Lines of Code:</tspan><tspan fill="#d0d7de"> .......... </tspan><tspan fill="#1f2328">228,338 </tspan><tspan fill="#d0d7de">(</tspan><tspan fill="#1a7f37">1,738,994++</tspan><tspan fill="#d0d7de">, </tspan><tspan fill="#cf222e">1,510,656--</tspan><tspan fill="#d0d7de">)</tspan></text>
   </g>
 
   <!-- Footer Quote Bar -->
   <line x1="22" y1="498" x2="898" y2="498" stroke="#d8dee4" stroke-width="1"/>
   <text x="26" y="526" class="small" fill="#24292f" font-style="italic">"I wish I could love a moment for the first time again."  — Until Then</text>
-  <text x="894" y="526" text-anchor="end" class="small" fill="#8c959f">synced 2026-12-20</text>
+  <text x="894" y="526" text-anchor="end" class="small" fill="#8c959f">synced 2026-12-21</text>
 </svg>
