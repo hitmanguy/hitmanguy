@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/dark_mode.svg?v=5">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/light_mode.svg?v=5">
-    <img alt="Sahil Chauhan terminal profile card" src="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/light_mode.svg?v=5" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/dark_mode.svg?v=6">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/light_mode.svg?v=6">
+    <img alt="Sahil Chauhan terminal profile card" src="https://raw.githubusercontent.com/hitmanguy/hitmanguy/main/assets/light_mode.svg?v=6" width="100%">
   </picture>
 </p>
 
@@ -26,29 +26,33 @@
 
 ---
 
-Building across hardware-aware systems (computer architecture, robotics, autonomous vehicles, signal processing) and intelligent software (programmable networking, quantized ML, voice AI). Most drawn to problems where physical constraints and machine learning meet.
+Building across hardware-aware systems (computer architecture, VLSI, robotics, autonomous vehicles, signal processing) and intelligent software (programmable networking, quantized ML, full-stack AI). Most drawn to problems where physical constraints and machine learning meet.
 
 ### Selected Work
 
-#### Hardware, Architecture & Robotics
+#### Top 4 Featured Projects (2 ECE + 2 CSE)
 
-| Project | Stack | Focus |
-| :--- | :--- | :--- |
-| **[RISC-V Pipelined Processor Simulator](https://github.com/hitmanguy/RISCV-implementation-in-C-with-F-and-Q-extensions)** | C++17 | 5-stage RV32IMF pipeline simulator with forwarding priority, 3-stage branch flush, 46 unit tests, and CMake CI |
-| **[HPSC Super-Vth Standard Cells (`DCMOS-hpsc-super-vth-standard-cells`)](https://github.com/hitmanguy/DCMOS-hpsc-super-vth-standard-cells)** | Cadence SKILL, Python | GPDK 45 nm Virtuoso/Spectre implementation & `autosim.il` suite for 8 HPSC cells (XOR2/3, XNR2/3, HA, FA, MAC1/2) reproducing IEEE TCAD 2026 |
-| **[Autonomous Vehicle Navigation Stack](https://github.com/hitmanguy/autonomous-vehicle-unstructured-roads)** | MATLAB, Simulink | Closed-loop perception (YOLOv8s + SAHI + DeepLab v3+), IMM fusion, multi-modal prediction, and 15-scenario verification |
-| **[ROS 2 SLAM (`slam_bot`)](https://github.com/hitmanguy/ros2_SLAM)** | Python, ROS 2 | Differential-drive robot simulation in Ignition Gazebo with EKF sensor fusion, SLAM Toolbox, Nav2, and Humble CI |
+| Track | Project | Stack | Highlights |
+| :--- | :--- | :--- | :--- |
+| **ECE** | **[RISC-V Pipelined Processor Simulator](https://github.com/hitmanguy/RISCV-implementation-in-C-with-F-and-Q-extensions)** | C++17 | 5-stage RV32IMF pipeline simulator with forwarding priority, 3-stage branch flush, 46 unit tests, and green CMake CI |
+| **ECE** | **[HPSC Super-Vth Standard Cells](https://github.com/hitmanguy/DCMOS-hpsc-super-vth-standard-cells)** | Cadence SKILL, Python | GPDK 45 nm Virtuoso/Spectre implementation & `autosim.il` suite for 8 HPSC cells (XOR2/3, XNR2/3, HA, FA, MAC1/2) reproducing IEEE TCAD 2026 |
+| **CSE** | **[Quantized Classifier in a P4 Switch](https://github.com/hitmanguy/ACN-quantized-classifier-p4switch)** | Python, P4, BMv2 | Decision-tree packet classifier compiled to ternary match-action tables; 16/8/6/4-bit accuracy vs. memory trade-off and 180+ passing tests |
+| **CSE** | **[ClinicalFlow (`clinicalflow-ecrf-ai`)](https://github.com/hitmanguy/clinicalflow-ecrf-ai)** | TypeScript, Python | AI clinical trial protocol & eCRF anomaly validation platform with Next.js 16, FastAPI, Groq, and MongoDB (National Finalist, Hackwise-IEEE) |
 
-#### AI, ML Systems & Software
+<details>
+<summary><samp>more projects (6)</samp></summary>
+<br>
 
-| Project | Stack | Focus |
-| :--- | :--- | :--- |
-| **[Quantized Classifier in a P4 Switch](https://github.com/hitmanguy/ACN-quantized-classifier-p4switch)** | Python, P4, BMv2 | Decision-tree packet classifier compiled to match-action tables; 16/8/6/4-bit accuracy vs. memory trade-off |
-| **[Multilingual Voice Chatbot (`Stark Voice Console`)](https://github.com/hitmanguy/multilingual-voice-chatbot)** | Python, TypeScript | Speech-to-speech chatbot with Whisper STT, NLLB-200 (18 languages), Hugging Face fine-tuned TinyLlama, XTTSv2/gTTS, and React UI |
-| **[ClinicalFlow (`clinicalflow-ecrf-ai`)](https://github.com/hitmanguy/clinicalflow-ecrf-ai)** | TypeScript, Python | AI-powered clinical trial protocol & eCRF validation platform with Next.js 16, FastAPI, Groq, and MongoDB (National Finalist, Hackwise-IEEE) |
-| **[AI Customer Support Platform (`ai-customer-support-platform`)](https://github.com/hitmanguy/ai-customer-support-platform)** | TypeScript, Python | Multi-role customer support & agent copilot platform with Next.js 15, NestJS/tRPC, FastAPI, Gemini 2.0 Flash, and Pinecone RAG (Silver Rank, Flipr Hackathon 27.1) |
-| **[Infineox (`infineox-discord-game`)](https://github.com/hitmanguy/infineox-discord-game)** | TypeScript | Multiplayer prison-escape puzzle & social-deduction RPG Discord bot (2nd Prize, Hacknite Hackathon) |
-| **[Summer Analytics 2025 (`summer-analytics-2025-ml`)](https://github.com/hitmanguy/summer-analytics-2025-ml)** | Python, Pathway, LightGBM | Real-time dynamic parking pricing engine (18k+ rows), AI Planet LightGBM hackathon, and EDA |
+| Track | Project | Stack | Focus |
+| :--- | :--- | :--- | :--- |
+| **ECE / AI** | **[Autonomous Vehicle Navigation Stack](https://github.com/hitmanguy/autonomous-vehicle-unstructured-roads)** | MATLAB, Simulink | Closed-loop perception (YOLOv8s + SAHI + DeepLab v3+), IMM fusion, multi-modal prediction, and 15-scenario verification |
+| **ECE** | **[ROS 2 SLAM (`slam_bot`)](https://github.com/hitmanguy/ros2_SLAM)** | Python, ROS 2 | Differential-drive robot simulation in Ignition Gazebo with EKF sensor fusion, SLAM Toolbox, Nav2, and Humble CI |
+| **CSE** | **[AI Customer Support Platform](https://github.com/hitmanguy/ai-customer-support-platform)** | TypeScript, Python | Multi-role support & agent copilot with Next.js 15, NestJS/tRPC, FastAPI, Gemini 2.0 Flash, and Pinecone RAG (Silver Rank, Flipr Hackathon 27.1) |
+| **CSE** | **[Multilingual Voice Chatbot (`Stark Voice Console`)](https://github.com/hitmanguy/multilingual-voice-chatbot)** | Python, TypeScript | Speech-to-speech chatbot with Whisper STT, NLLB-200 (18 languages), Hugging Face fine-tuned TinyLlama, XTTSv2/gTTS, and React UI |
+| **CSE** | **[Infineox (`infineox-discord-game`)](https://github.com/hitmanguy/infineox-discord-game)** | TypeScript | Multiplayer prison-escape puzzle & social-deduction RPG Discord bot (2nd Prize, Hacknite Hackathon) |
+| **CSE / ML** | **[Summer Analytics 2025](https://github.com/hitmanguy/summer-analytics-2025-ml)** | Python, Pathway, LightGBM | Real-time dynamic parking pricing engine (18k+ rows), AI Planet LightGBM hackathon, and EDA |
+
+</details>
 
 ---
 
@@ -56,8 +60,8 @@ Building across hardware-aware systems (computer architecture, robotics, autonom
 <summary><samp>toolbox &amp; stack</samp></summary>
 <br>
 
-- **AI / ML & Software:** Python, PyTorch, TypeScript, React, Node.js, Whisper, NLLB, Coqui TTS, P4 (BMv2 / Mininet)
-- **Hardware, Embedded & Robotics:** C/C++, RISC-V architecture, MATLAB, Simulink, ROS 2, compressive sensing / DSP
-- **Core Tools:** Linux, Git, LaTeX, Jupyter
+- **AI / ML & Software:** Python, PyTorch, TypeScript, Next.js, React, NestJS, FastAPI, Whisper, NLLB, P4 (BMv2 / Mininet)
+- **Hardware, Embedded & Robotics:** C/C++, RISC-V architecture, Cadence Virtuoso / Spectre / SKILL, MATLAB, Simulink, ROS 2
+- **Core Tools:** Linux, Git, MongoDB, LaTeX, Jupyter
 
 </details>
