@@ -35,6 +35,7 @@ Building across hardware-aware systems (computer architecture, robotics, autonom
 | Project | Stack | Focus |
 | :--- | :--- | :--- |
 | **[RISC-V Pipelined Processor Simulator](https://github.com/hitmanguy/RISCV-implementation-in-C-with-F-and-Q-extensions)** | C++17 | 5-stage RV32IMF pipeline simulator with forwarding priority, 3-stage branch flush, 46 unit tests, and CMake CI |
+| **[HPSC Super-Vth Standard Cells (`DCMOS-hpsc-super-vth-standard-cells`)](https://github.com/hitmanguy/DCMOS-hpsc-super-vth-standard-cells)** | Cadence SKILL, Python | GPDK 45 nm Virtuoso/Spectre implementation & `autosim.il` suite for 8 HPSC cells (XOR2/3, XNR2/3, HA, FA, MAC1/2) reproducing IEEE TCAD 2026 |
 | **[Autonomous Vehicle Navigation Stack](https://github.com/hitmanguy/autonomous-vehicle-unstructured-roads)** | MATLAB, Simulink | Closed-loop perception (YOLOv8s + SAHI + DeepLab v3+), IMM fusion, multi-modal prediction, and 15-scenario verification |
 | **[ROS 2 SLAM (`slam_bot`)](https://github.com/hitmanguy/ros2_SLAM)** | Python, ROS 2 | Differential-drive robot simulation in Ignition Gazebo with EKF sensor fusion, SLAM Toolbox, Nav2, and Humble CI |
 
