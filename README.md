@@ -45,7 +45,7 @@ At **IIIT Bangalore**, building across both **ECE** (computer architecture, sign
 | **[Quantized Classifier in a P4 Switch](https://github.com/hitmanguy/ACN-quantized-classifier-p4switch)** | Python, P4, BMv2 | Decision-tree packet classifier compiled to match-action tables; 16/8/6/4-bit accuracy vs. memory trade-off |
 | **[Multilingual Voice Chatbot (`Stark Voice Console`)](https://github.com/hitmanguy/multilingual-voice-chatbot)** | Python, TypeScript | Speech-to-speech chatbot with Whisper STT, NLLB-200 (18 languages), Hugging Face fine-tuned TinyLlama, XTTSv2/gTTS, and React UI |
 | **[Infineox (`infineox-discord-game`)](https://github.com/hitmanguy/infineox-discord-game)** | TypeScript | Multiplayer prison-escape puzzle & social-deduction RPG Discord bot (2nd Prize, IIIT Bangalore Hacknite) |
-| **[Summer Analytics 2025](https://github.com/hitmanguy/summer_analytics_2025)** | Jupyter, Python | Data analytics assignments and capstone notebook work |
+| **[Summer Analytics 2025 (`summer-analytics-2025-ml`)](https://github.com/hitmanguy/summer-analytics-2025-ml)** | Python, Pathway, LightGBM | IIT Guwahati ML portfolio: real-time dynamic parking pricing engine (18k+ rows), AI Planet LightGBM hackathon, and EDA |
 
 ---
 
