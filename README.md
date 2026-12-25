@@ -40,11 +40,12 @@ Building across hardware-aware systems (computer architecture, VLSI, robotics, a
 | **CSE** | **[ClinicalFlow (`clinicalflow-ecrf-ai`)](https://github.com/hitmanguy/clinicalflow-ecrf-ai)** | TypeScript, Python | AI clinical trial protocol & eCRF anomaly validation platform with Next.js 16, FastAPI, Groq, and MongoDB (National Finalist, Hackwise-IEEE) |
 
 <details>
-<summary><samp>more projects (6)</samp></summary>
+<summary><samp>more projects (7)</samp></summary>
 <br>
 
 | Track | Project | Stack | Focus |
 | :--- | :--- | :--- | :--- |
+| **ECE** | **[Mutual-Coupling-Aware Active RIS Estimation](https://github.com/hitmanguy/active-ris-mutual-coupling-estimation)** | MATLAB, Python | Active-RIS parametric MLE reproduction (IEEE Comm. Letters 2026) extended with dipole mutual coupling, Nyquist stability bounds, and embedded network physics |
 | **ECE / AI** | **[Autonomous Vehicle Navigation Stack](https://github.com/hitmanguy/autonomous-vehicle-unstructured-roads)** | MATLAB, Simulink | Closed-loop perception (YOLOv8s + SAHI + DeepLab v3+), IMM fusion, multi-modal prediction, and 15-scenario verification |
 | **ECE** | **[ROS 2 SLAM (`slam_bot`)](https://github.com/hitmanguy/ros2_SLAM)** | Python, ROS 2 | Differential-drive robot simulation in Ignition Gazebo with EKF sensor fusion, SLAM Toolbox, Nav2, and Humble CI |
 | **CSE** | **[AI Customer Support Platform](https://github.com/hitmanguy/ai-customer-support-platform)** | TypeScript, Python | Multi-role support & agent copilot with Next.js 15, NestJS/tRPC, FastAPI, Gemini 2.0 Flash, and Pinecone RAG (Silver Rank, Flipr Hackathon 27.1) |
